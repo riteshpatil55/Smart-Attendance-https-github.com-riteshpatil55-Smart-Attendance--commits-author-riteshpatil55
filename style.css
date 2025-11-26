@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #202020, #3d3d3d);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.coin {
+  width: 200px;
+  height: 200px;
+  margin: 20px auto;
+  perspective: 1000px;
+}
+
+.coin img {
+  width: 100%;
+  transition: transform 1s ease-in-out;
+  transform-style: preserve-3d;
+}
+
+button {
+  padding: 14px 28px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 25px;
+  background: #ffc107;
+  color: #000;
+  cursor: pointer;
+  margin-top: 15px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.4);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #ffdd33;
+}
+
+#resultText {
+  font-size: 1.3rem;
+  margin-top: 20px;
+}
